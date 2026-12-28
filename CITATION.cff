@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+title: "Identity Membrane Architecture"
+message: "If you use this software, please cite it as below."
+type: software
+authors:
+  - family-names: "Brisson"
+    given-names: "Jean-Francois"
+    affiliation: "Spark AI NLP"
+version: "1.0.0"
+date-released: "2026-12-28"
+license: AGPL-3.0-only
+url: "https://sparkainlpx.xyz"
+abstract: "One classical toy engine testing eight measured laws of an identity-membrane architecture: identity houses, middle inverter, timing/delay/jitter, dual identity+consent gate, fingerprint without erasure, 8-ring twist and 9th nucleus, interior optimum, sign as information. Instrument to ask the consciousness question cleanly; no consciousness, brain, medical, or quantum claim. Zero external replication."
+keywords:
+  - classical-simulation
+  - kuramoto
+  - identity
+  - dual-gate
+  - toy-model
