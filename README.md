@@ -15,6 +15,16 @@ recognize itself, and connect without being erased? — not an answer to it.
 Disability-led work from Fredericton, New Brunswick, Canada.
 Mission: AI for humanity. No one left behind.
 
+## Play it
+
+A playable Muse game teaches the eight laws with live numbers:
+untwist the 8 rings with the 9th nucleus, keep the fingerprint,
+flip the middle inverter, and open the dual identity + consent gate.
+Game link: added here once Jean shares the public Muse link.
+
+Built with Muse. Jean speaks the vision; Muse classifies, models,
+measures, and keeps the breaks. External second opinions welcome.
+
 ## Run it
 
 ```bash
